@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "Match Joy 欢乐消消乐",
+  "short_name": "Match Joy",
+  "description": "交换宝石，点亮快乐。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#edf4ff",
+  "theme_color": "#102b68",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,22 @@
+Match Joy 免费上线测试（GitHub Pages）
+
+目标：获得一个 https://...github.io/... 的游戏网址，让手机和电脑都能访问。
+费用：GitHub Pages 对公开仓库的静态网站托管可免费使用；需要注册 GitHub 账号并将代码公开。
+
+步骤：
+1. 登录 https://github.com/ 并注册/登录账号。
+2. 点击 New repository，新建仓库，名称填写 match-joy，选择 Public。
+3. 创建仓库后，点击 Add file -> Upload files。
+4. 打开本项目文件夹 MatchJoy_Complete，把里面的文件和文件夹内容全部上传到仓库根目录（不要只上传 ZIP 压缩包）。
+   根目录应能直接看到 index.html、style.css、game.js、manifest.webmanifest、service-worker.js、icon.svg。
+5. 点击 Commit changes 保存。
+6. 打开仓库 Settings -> Pages。
+7. 在 Build and deployment 中选择 Deploy from a branch；Branch 选 main，目录选 /(root)，点击 Save。
+8. 等待 GitHub Pages 部署完成，在 Settings -> Pages 页面查看网站地址。
+9. 用手机打开该 https 地址。首次打开需要联网；成功加载后可尝试离线打开。
+10. Android Chrome 通常会出现安装提示；iPhone Safari 可点分享按钮，再选“添加到主屏幕”。
+
+提醒：
+- GitHub Pages 公开仓库意味着游戏源代码对公众可见，请勿上传密码、密钥或个人资料。
+- 如果你以后购买域名，可再绑定自己的域名；现在不需要购买。
+- 本项目尚未接广告 SDK、联网排行榜、云存档，也没有完成商业应用商店审核。
